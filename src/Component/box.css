@@ -1,0 +1,36 @@
+
+.input-box {
+  display: flex;
+  justify-content: space-between;
+  gap: 30px;
+  padding: 20px 24px;
+  width: 300px;
+  background: #e7c6c6;
+  border-radius: 12px;
+  border: 1px solid #d8d8d8;
+}
+
+.field {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+}
+
+label {
+  font-size: 14px;
+  color: #991818;
+  margin-bottom: 6px;
+}
+
+input,
+select {
+  border: none;
+  outline: none;
+  font-size: 15px;
+  font-weight: 500;
+  background: transparent;
+}
+
+select {
+  cursor: pointer;
+}

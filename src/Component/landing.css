@@ -1,0 +1,69 @@
+body {
+margin: 0;
+min-height: 100vh;
+display: block;
+justify-content: center; /* horizontal */
+background-color: cadetblue;
+
+}
+
+.container{
+    background-color: aliceblue;
+    border-radius: 20px;
+    width: 40%;
+    margin: auto;
+    margin-top: 5%;
+    padding-bottom: 60px;
+    border: 2px solid black;
+    height: 100%;
+    text-align: center;
+
+}
+.input_field {
+  display: flex;
+  flex-direction: row;
+  gap: 20px;
+
+  width: 520px;        /* IMPORTANT */
+  text-align: left;    /* IMPORTANT */
+
+  font-size: 24px;
+  font-weight: 800;
+  color: #333;
+  margin: 2%;
+  
+}
+
+.input_field input {
+  width: 60%;         /* make it match label width */
+  padding: 6px 15px 3px 15px;
+
+  font-size: 19px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  outline: none;
+}
+
+.input_field input:focus {
+  border-color: #4f46e5;
+  box-shadow: 0 0 0 2px rgba(79, 70, 229, 0.2);
+}
+.name{
+    width: 200px;
+}
+.btn{
+     border: none;
+    cursor: pointer;
+    border-radius: 999px;
+    font-weight: 700;
+    transition: all 0.25s ease;
+    padding: 10px 26px;
+    background: linear-gradient(135deg, #00f7ff, #007a85);
+    color: #002b30;
+    box-shadow: 0 10px 25px rgba(0,247,255,0.3);
+    margin: 10px;
+}
+span{
+    color: #4f46e5;
+    cursor: pointer;
+}
