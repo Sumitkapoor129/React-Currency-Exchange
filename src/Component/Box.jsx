@@ -9,8 +9,7 @@ function Box(props){
     }
   
     const handelCurr=(e)=>{ 
-        props.convert(e.target.value)
-        props.cr();
+        props.convertt(e.target.value)
     }
     return(
 <div className="input-box">
@@ -22,9 +21,9 @@ function Box(props){
   <div className="field select-field">
     <label>Currency Type</label>
     <select value={props.default} onChange={handelCurr}>
-      <option>USD</option>
-      <option>INR</option>
-      <option>EUR</option>  
+      {props.curr.map((val)=>{
+      return <option key={val} value={val} >{val}</option>;
+      })}
     </select>
   </div>
 </div>
